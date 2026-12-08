@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Continentzoo parser</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            min-width: 300px;
+            padding: 1em;
+        }
+        button, select {
+            margin: 0.5em 0;
+            padding: 0.3em 0.5em;
+            cursor: pointer;
+        }
+        label {
+            display: block;
+            margin: 0.5em 0;
+        }
+        h2, h3 {
+            margin: 0.5em 0;
+        }
+    </style>
+</head>
+<body>
+<h2>Товары: <span id="countProducts">-</span></h2>
+<hr>
+<button id="startParse">Начать парсинг</button>
+<hr>
+<button id="downloadCsv">Скачать csv</button>
+<hr>
+<label for="brand">Бренд для отправки:</label>
+<select id="brand">
+    <option></option>
+    <option value="brit">Брит</option>
+    <option value="molina">Molina</option>
+</select>
+<button id="upload">Отправить данные</button>
+<script src="popup.js"></script>
+</body>
+</html>
